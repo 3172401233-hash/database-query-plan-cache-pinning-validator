@@ -1,0 +1,14 @@
+{
+  "name": "database-query-plan-cache-pinning-validator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "计划缓存钉住与依赖失效审计器（纯内存模拟，不连接数据库）",
+  "main": "src/auditor.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=24.16.0"
+  }
+}
